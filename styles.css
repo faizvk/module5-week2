@@ -1,0 +1,143 @@
+body {
+  background-color: #111315;
+  position: relative;
+  color: white;
+  padding: 0;
+  margin: 0;
+}
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  background-color: #191d20;
+  height: 60px;
+  width: 80%;
+  position: fixed;
+  right: 0px;
+  z-index: 1;
+}
+button {
+  background-color: #ff2424;
+  padding: 10px 40px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #e34848;
+}
+.side-img {
+  height: 200px;
+  width: 200px;
+  border-radius: 100%;
+}
+.profile {
+  height: 50px;
+  width: 50px;
+}
+input {
+  background: url("./images/search\ 1.png") no-repeat 10px center;
+  padding: 10px 40px;
+  background-size: 16px 16px;
+  border: none;
+  background-color: #272a30;
+  border-radius: 5px;
+  width: 70%;
+  color: white;
+}
+input:focus {
+  outline: none;
+}
+.sidebar {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 20%;
+  position: fixed;
+  left: 0px;
+  top: 0px;
+}
+ol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 20px;
+  list-style-position: outside;
+  width: 200px;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  color: grey;
+}
+.menu {
+  width: 78%;
+  position: absolute;
+  right: 0px;
+  top: 65px;
+  padding-left: 30px;
+}
+.ad-img {
+  width: 98%;
+  border-radius: 30px;
+  height: 370px;
+}
+.menu > h3 {
+  padding-left: 30px;
+}
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 350px;
+  height: 280px;
+  background-color: #191d20;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 2px 1px 2px black;
+}
+.card-img {
+  width: 350px;
+  height: 190px;
+  background-color: grey;
+  border-radius: 8px;
+}
+.order-summary {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #191d20;
+  border-radius: 10px;
+  width: 95%;
+}
+.order-summary h3 {
+  margin-top: 0;
+}
+.add-img {
+  width: 30px;
+  height: 30px;
+  border: 10px black;
+  background-size: 100%;
+  border-radius: 5px;
+  margin-top: 40px;
+}
+.add-img:hover {
+  border: 1px solid grey;
+  border-radius: 10px;
+}
+.detail {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
